@@ -17,7 +17,7 @@ Preserves previous deliverable packages; it is not the maintained website source
 
 ## Getting started
 
-For the maintained portfolio source, visit [final](https://github.com/shivarajknr1997-hub/final).
+For the maintained portfolio source, visit [final](https://github.com/shivaraj-cloudops/final).
 
 ## Status & limitations
 
@@ -25,4 +25,4 @@ Archived ZIPs were not unpacked or tested.
 
 ---
 
-[Repository directory and engineering profile](https://github.com/shivarajknr1997-hub)
+[Repository directory and engineering profile](https://github.com/shivaraj-cloudops)
